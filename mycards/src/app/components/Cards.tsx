@@ -1,5 +1,5 @@
 "use client";
-import { motion, AnimatePresence, useMotionValue } from "motion/react";
+import { motion, AnimatePresence, useMotionValue } from "framer-motion";
 import React, {
   useState,
   useEffect,
